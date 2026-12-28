@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+# Data and generated artefacts (rebuild with `make bootstrap`)
+/data/
+/artifacts/
+# Secrets
+.env

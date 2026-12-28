@@ -1,0 +1,12 @@
+services:
+  fraudshield:
+    build: .
+    # Published on localhost only: the API has no authentication (see README, Known limitations).
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      FRAUDSHIELD_LLM_MODEL: ${FRAUDSHIELD_LLM_MODEL:-claude-opus-5-6}
+      FRAUDSHIELD_LLM_ENABLED: ${FRAUDSHIELD_LLM_ENABLED:-true}
+    volumes: ["artifacts:/app/artifacts"]
+volumes:
+  artifacts:
